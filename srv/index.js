@@ -16,7 +16,7 @@ module.exports = function(app) {
 		}
 	});
 
-	app.get('*', urlencodedParser, function(req, res) {
+	app.get(/(.*)/, urlencodedParser, function(req, res) {
 		if (req.useragent.isMobile) {
         	res.send(mobileIndexPage);
     	} else {
