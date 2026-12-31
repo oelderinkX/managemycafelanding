@@ -1,9 +1,9 @@
-var url = require('url');
-var params = url.parse(process.env.DATABASE_URL);
-var auth = params.auth.split(':');
+const url = require('url');
+const params = url.parse(process.env.DATABASE_URL);
+const auth = params.auth.split(':');
 
 function localPgConfig() {
-	var config = {
+	const config = {
 		user: auth[0],
 		password: auth[1],
 		host: params.hostname,

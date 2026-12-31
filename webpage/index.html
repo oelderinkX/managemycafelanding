@@ -16,26 +16,26 @@
     <script>
 
     function sendRegister() {
-        var register = document.getElementById("register");
+        const register = document.getElementById("register");
 
-        var to = 'manage';
+        let to = 'manage';
         to += 'mycafe@out';
         to += 'look.com';
 
-        var subject = 'Register My Cafe';
-        var body = 'Please fill the following,\n\n';
+        const subject = 'Register My Cafe';
+        let body = 'Please fill the following,\n\n';
         body += 'Shop name: \n';
         body += 'Shop phone number: \n';
         body += 'Owner names: \n';
         body += 'Manager names: \n\n';
         body += 'Thanks, Manage My Cafe';
 
-        var args = [];
+        const args = [];
 
         args.push('subject=' + encodeURIComponent(subject));
         args.push('body=' + encodeURIComponent(body))
 
-        var url = 'mai';
+        let url = 'mai';
         url += 'lto';
         url += ':' + encodeURIComponent(to);
 
